@@ -1,0 +1,43 @@
+{
+  "device": {
+    "name": "generic-3d-tlc-512g",
+    "page_size_bytes": 16384,
+    "pages_per_block": 768,
+    "total_blocks": 43680,
+    "codeword_bits": 8192,
+    "ecc_correctable_bits": 40,
+    "fresh_rber": 0.0008,
+    "rated_pe_cycles": 1500
+  },
+  "endurance": {
+    "wear_scale": 1200.0,
+    "beta": 1.5,
+    "saturation_rber": 0.04,
+    "sigma": 0.04,
+    "cycle_points": 12,
+    "max_cycles": 5000,
+    "seed": 2026
+  },
+  "retention": {
+    "hours": 168.0,
+    "temperature_c": 85.0,
+    "reference_hours": 24.0,
+    "reference_temperature_c": 25.0,
+    "exponent": 0.33,
+    "activation_ev": 1.1,
+    "scale": 0.0005
+  },
+  "disturb": {
+    "reads": 5000000,
+    "reference_reads": 1000000,
+    "rate": 0.1
+  },
+  "wear_leveling": {
+    "blocks": 256,
+    "writes": 20000,
+    "hot_fraction": 0.8,
+    "hot_pool_fraction": 0.2,
+    "seed": 7
+  },
+  "output_dir": "data/processed"
+}

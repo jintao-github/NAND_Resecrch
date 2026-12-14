@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# generated artefacts
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/pe_cycle_sample.csv
+data/processed/*
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
+
+# editor / OS noise
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nand-endurance"
+version = "0.1.0"
+description = "Endurance, retention and read-disturb analysis for NAND flash memory"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "jintao-github" }]
+keywords = ["nand", "flash", "endurance", "retention", "reliability"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/jintao-github/NAND-FLASH-Endurance-Research"
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+nand-endurance = "nand_endurance.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nand_endurance*"]
